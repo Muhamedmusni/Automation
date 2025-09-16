@@ -1,0 +1,32 @@
+[
+  {
+    "id": "GF_BIRTHDAY_2025",
+    "description": "Girlfriend's Birthday",
+    "type": "one-time",
+    "date": "2025-10-28", 
+    "time": "09:00",
+    "recipient": "+94XXXXXXXXX",
+    "message": "💖 Don't forget! It's [Name]'s birthday today! Make it special. 💖",
+    "status": "pending"
+  },
+  {
+    "id": "RENT_PAYMENT",
+    "description": "Pay Rent Money",
+    "type": "monthly",
+    "day_of_month": 29,
+    "time": "11:00",
+    "recipient": "+94XXXXXXXXX",
+    "message": "Rent is due soon!  मकान का किराया. Once paid, mark it as done here: ",
+    "status": "pending"
+  },
+  {
+    "id": "PROJECT_DEADLINE",
+    "description": "Project Deadline",
+    "type": "one-time",
+    "date": "2025-09-20",
+    "time": "10:00",
+    "recipient": "+94XXXXXXXXX",
+    "message": "Friendly nudge: The big project deadline is today. Let's finish strong! 💪",
+    "status": "pending"
+  }
+]
